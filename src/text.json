@@ -1,0 +1,1005 @@
+{
+    "ar" : {
+        "hero":{
+            "theMenu" : "قائمة الطعام",
+            "theStory": "قصتنا"
+        },
+        "menu": {
+            "title" : "المنيو",
+            "description" : "استمتع بتجربة طعام فريدة و التاريخ حولك",
+            "breakfast" : {
+                "name": "الإفطار",
+                "items":[
+                    {
+                        "name": "فطار ريفي",
+                        "description": "فطور مشكلت يقدم مع جبنة قديمة، عسل اسود، طحينة، قشطة و جبنة بالطماطم و زيت زيتون، بيض مدمرج، زيتون، عيش بلدي، عصير، شاي او قهوة",
+                        "price": 650,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "فطار مصري",
+                        "description": "فول مدمس، طعمية، بيض مسلوق جبنة بالطماطم، زيتون، عيش بلدي، باشاميل مقلي، عيش بلدي، عصير، شاي او قهوة",
+                        "price": 650,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "فطار كونتيننتال",
+                        "description": "مربي، وزبدة وعسل، زبادي سادة، فواكه طازجة، بيض، كرواسون وتوست، عصير، شاي او قهوة",
+                        "price": 620,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "coldAppetizers" : {
+                "name": "المقبلات الباردة",
+                "items":[
+                    {
+                        "name": "بابا غنوج",
+                        "description": "باذنجان مشوى بتتبيلة الطحينة و الزبادى",
+                        "price": 120,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "حمص",
+                        "description": "الحمص المطحون مع وزيت الزيتون والبابريكا",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "طحينة",
+                        "description": "طحينة على الطريقة المصرية مع الليمون",
+                        "price": 120,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "البصارة التقليدية",
+                        "description": "بصارة هو طبق من الأكلات المصرية الشعبية الغنية في العديد من طاولات المقبلات حيث يكون من حبوب الفول المطهو مع الأعشاب الخضراء، المطعم بالبصل المقلي و الكزبره",
+                        "price": 120,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "سلطة الجرجير",
+                        "description": "الجرجير مع البسطرمة و الجبنة الشل متبله زيت الزيتون ودبس الرمان وحبه البركة",
+                        "price": 230,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "سلطة بلدي",
+                        "description": "تشكيلة من الخضروات الطازجة المتبله زيت الزيتون",
+                        "price": 95,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "ورق العنب المتبل",
+                        "description": "ورق العنب المحشو بالأرز والأعشاب الطازجه و المتبل بالليمون و زيت الزيتون",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "زيتون زيارة",
+                        "description": "تشكيلة من الزيتون الأخضر و الأسود المتبل بالأعشاب العطريه و زيت الزيتون",
+                        "price": 70,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "hotAppetizers" : {
+                "name": "المقبلات الساخنة",
+                "items":[
+                    {
+                        "name": "فطيرة البط",
+                        "description": "فطيره الزبده المحشوه بقطع البط مع العسل والبهارات",
+                        "price": 520,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "فطيرة السجق",
+                        "description": "فطيره السجق الشرقي مع البصل المكرمل والفلفل الالوان",
+                        "price": 480,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "كفته لحم العجل بالبرغل",
+                        "description": "كرات اللحم العجلي بالبرغل المحمره بالتوم و الزبده",
+                        "price": 320,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "ممبار",
+                        "description": "ممبار محشي بالأرز والأعشاب الطازجة",
+                        "price": 230,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "soups" : {
+                "name": "الشوربة",
+                "items":[
+                    {
+                        "name": "شوربة الحمام بالفريك",
+                        "description": "فريك مطهي مع مرق الحمام و قطع البصل المقلي وطعم الحمام",
+                        "price": 280,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "شوربة عدس",
+                        "description": "شوربة العدس المصريه بالكمون والليمون والخبز المحمص مع التوم",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "شوربة قرنبيط بقطع البط",
+                        "description": "شوربة القرنبيط الكريمي المطعم بشرائح الكرات وزيت الزيتون وطعم البط",
+                        "price": 185,
+                        "img": "/",
+                        "page": true
+                    }
+                ]
+            },
+            "ziyaraSpecialties" : {
+                "name": "مختارات زيارة",
+                "items":[
+                    {
+                        "name": "أوزي زيارة",
+                        "description": "قطع من لحم الضاني تقدم مع الصوص البني والارز بخلطة المكسرات و البسله و الزبيب والقرفه",
+                        "price": 1100,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "الحمام",
+                        "description": "حمام قريه (محلي) محشي بالارز و المكسرات (قطعتين)",
+                        "price": 850,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "البط بلدي",
+                        "description": "شرائح البط المكرمل مع الكرات يقدم على الطريقة المصرية مع الفريك المصري بالجزر",
+                        "price": 580,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "ريش ضاني مع ورق العنب",
+                        "description": "ريش اللحم الضاني مقدمة مع ورق العنب تقدم مع سلطة الزبادي",
+                        "price": 1200,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "فتة الموزة الضاني",
+                        "description": "فتة الموزة الضاني تقدم مع الأرز، الخبز المحمص وصلصه الطماطم بالتوم",
+                        "price": 930,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "موزة ضاني روستو",
+                        "description": "موزة ضاني بالصوص البني تقدم مع ارز ني ومكعبات البطاطس والروزماري",
+                        "price": 950,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "كفتة خشخاش",
+                        "description": "كفتة اللحم المشوية مع صلصة الخشخاش ودبس الرمان و ارز بالزعفران (حاره)",
+                        "price": 520,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "كفته مع صوص الكرز",
+                        "description": "كفتة لحم مع صوص الكرز والزبدة والطرخون تقدم مع الأرز المدخن",
+                        "price": 560,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "كفتة اللحم العجلي بالأرز",
+                        "description": "كرات اللحم العجلي المشوية بالأرز تقدم بصوص الطماطم و التوم تقدم مع الأرز بالعيون المعصفر",
+                        "price": 420,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "دجاج مسحب",
+                        "description": "نصف دجاجه مشوية غلاية متبله بالملح، التوم و زيت الزيتون وتقدم مع الخضروات المشوية و الأرز الابيض وسلطة الطحينه",
+                        "price": 450,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "دجاج محشي بالخضروات",
+                        "description": "رول دجاج محشي بالخضروات يقدم مع صوص الكزبرة بالكرات وارز أبيض بسمتي",
+                        "price": 480,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "لمة العيلة (يكفي لفردين)",
+                        "description": "مقبلات زيارة، كفتة مشوية، شيش طاوق، كباب، جبن بلدي مشوي تقدم مع أرز ني، خضار مشوي وسلطة طحينة",
+                        "price": 1700,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "tajin" : {
+                "name": "طواجن",
+                "items":[
+                    {
+                        "name": "طاجن أرز معمر بالحمام",
+                        "description": "طاجن الارز المعمر المصري بالزبده و القشده بقطع الحمام",
+                        "price": 990,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "طاجن عكاوي",
+                        "description": "طاجن العكاوي مع البصل و التوابل يقدم مع الأرز بالعيون المعصفر",
+                        "price": 720,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "طاجن كباب حلة",
+                        "description": "قطع اللحم الضاني المطهو مع البصل المكرمل يقدم مع الارز الابيض",
+                        "price": 650,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "طاجن باميه بالحمة",
+                        "description": "طاجن باميه باللحمه البقري مطهو مع صلصه الطماطم و البصل يقدم مع الأرز الابيض",
+                        "price": 550,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "طاجن ملوخية",
+                        "description": "طاجن ملوخيه مصري بالطشه تقدم مع ارز بالشعريه",
+                        "price": 220,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "desserts" : {
+                "name": "الحلويات",
+                "items":[
+                    {
+                        "name": "معمول زيارة",
+                        "description": "معمول مع الكزبره بطريقه زياره الخاصه",
+                        "price": 360,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "فطيرة البلح",
+                        "description": "تقدم مع عين الجمل و الكزبره",
+                        "price": 280,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "روزو",
+                        "description": "ارز باللبن بطريقه زياره الخاصه مع هريسة جوز الهند والقرفه وعين الجمل المكرمل و ايس كريم مستكه",
+                        "price": 260,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "عاشورة الوالي",
+                        "description": "عاشوره مع المكسرات المكرمله، تقدم مع الحلاوة الشعر",
+                        "price": 220,
+                        "img": "/",
+                        "page": true
+                    }
+                ]
+            },
+            "coldBeverages" : {
+                "name": "المشروبات الباردة",
+                "items":[
+                    {
+                        "name": "العصائر الموسمية الطازجة",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "عصير الليمون بالنكهات",
+                        "description": "إختيارك من نكهة النعناع او الريحان",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "حليب مثلج",
+                        "description": "حليب مخلوط مع الثلج، شراب جوز الهند و نعناع طازج و مكسرات",
+                        "price": 140,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "سموزي البلح",
+                        "description": "تمر ممزوج بالحليب والعسل والزبادي مع الثلج",
+                        "price": 150,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "مياه غازية",
+                        "description": "",
+                        "price": 85,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "مشروب الشعير (بيريل)",
+                        "description": "",
+                        "price": 90,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "ريد بول",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "hotBeverages" : {
+                "name": "المشروبات الساخنة",
+                "items":[
+                    {
+                        "name": "موغات مصري",
+                        "description": "الموغات المصري بالسمن البلدي و السمسم",
+                        "price": 160,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "حليب",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "شاي نكهات وأعشاب",
+                        "description": "",
+                        "price": 80,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "قهوة تركي",
+                        "description": "",
+                        "price": 90,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "قهوة فرنساوي",
+                        "description": "",
+                        "price": 110,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "كافيه لاتيه",
+                        "description": "",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "كابتشينو",
+                        "description": "",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "قهوة امريكي",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "اسبرسو",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "اسبرسو دبل",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "قهوة أمريكانو",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "قهوة ميكاتو",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "مشروب الشوكولاتة الساخن",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "براد شاي مصري (يكفي فردين أو أكثر)",
+                        "description": "",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "water" : {
+                "name": "المياه",
+                "items":[
+                    {
+                        "name": "مياه صغيرة",
+                        "description": "",
+                        "price": 60,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "مياه كبيرة",
+                        "description": "",
+                        "price": 90,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "مياه فوارة",
+                        "description": "",
+                        "price": 120,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            }
+        }
+        
+    },
+    "en" : {
+        "hero":{
+            "theMenu" : "The Menu",
+            "theStory": "Our Story"
+        },
+        "menu": {
+            "title" : "The Menu",
+            "description" : "Enjoy a unique taste experience with history all around you",
+            "breakfast" : {
+                "name": "Breakfast",
+                "items":[
+                    {
+                        "name": "Country Breakfast",
+                        "description": "Assorted breakfast served with aged cheese, black honey, tahini, cream & cheese with tomatoes & olive oil, scrambled eggs, olives, baladi bread, juice, tea or coffee",
+                        "price": 650,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Egyptian Breakfast",
+                        "description": "Foul medames, falafel, boiled eggs, cheese with tomatoes, olives, baladi bread, fried béchamel, baladi bread, juice, tea or coffee",
+                        "price": 650,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Continental Breakfast",
+                        "description": "Jam, butter & honey, plain yogurt, fresh fruits, eggs, croissant & toast, juice, tea or coffee",
+                        "price": 620,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "coldAppetizers" : {
+                "name": "Cold Appetizers",
+                "items":[
+                    {
+                        "name": "Baba Ghanouj",
+                        "description": "Grilled eggplant with tahini & yogurt dressing",
+                        "price": 120,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Hummus",
+                        "description": "Ground chickpeas with olive oil & paprika",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Tahini",
+                        "description": "Egyptian-style tahini with lemon",
+                        "price": 120,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Traditional Bessara",
+                        "description": "A classic Egyptian street food staple found on many appetizer tables, made from cooked fava beans with fresh green herbs, topped with fried onions & coriander",
+                        "price": 120,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Arugula Salad",
+                        "description": "Arugula with pastrami & halloumi cheese dressed in olive oil, pomegranate molasses & nigella seeds",
+                        "price": 230,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Baladi Salad",
+                        "description": "A fresh assortment of seasonal vegetables dressed with olive oil",
+                        "price": 95,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Marinated Grape Leaves",
+                        "description": "Grape leaves stuffed with rice & fresh herbs, marinated with lemon & olive oil",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Ziyara Olives",
+                        "description": "An assortment of green & black olives marinated with aromatic herbs & olive oil",
+                        "price": 70,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "hotAppetizers" : {
+                "name": "Hot Appetizers",
+                "items":[
+                    {
+                        "name": "Duck Pie",
+                        "description": "Butter pastry stuffed with duck pieces, honey & spices",
+                        "price": 520,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Sausage Pie",
+                        "description": "Oriental sausage pie with caramelized onions & colored peppers",
+                        "price": 480,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Veal Kofta with Bulgur",
+                        "description": "Veal meatballs with bulgur, browned with garlic & butter",
+                        "price": 320,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Mombar",
+                        "description": "Mombar stuffed with rice & fresh herbs",
+                        "price": 230,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "soups" : {
+                "name": "Soups",
+                "items":[
+                    {
+                        "name": "Pigeon Soup with Freekeh",
+                        "description": "Freekeh cooked in pigeon broth with fried onion pieces & pigeon flavor",
+                        "price": 280,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Lentil Soup",
+                        "description": "Egyptian lentil soup with cumin, lemon & toasted bread with garlic",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Cauliflower Soup with Duck",
+                        "description": "Creamy cauliflower soup infused with leek slices, olive oil & duck flavor",
+                        "price": 185,
+                        "img": "/",
+                        "page": true
+                    }
+                ]
+            },
+            "ziyaraSpecialties" : {
+                "name": "Ziyara Specialties",
+                "items":[
+                    {
+                        "name": "Ziyara Ouzi",
+                        "description": "Lamb pieces served with brown sauce and rice mixed with nuts, peas, raisins & cinnamon",
+                        "price": 1100,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Pigeon",
+                        "description": "Village (local) pigeon stuffed with rice & nuts (two pieces)",
+                        "price": 850,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Local Duck",
+                        "description": "Caramelized duck slices with leeks, served Egyptian-style with Egyptian freekeh & carrots",
+                        "price": 580,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Lamb Chops with Grape Leaves",
+                        "description": "Lamb chops served with grape leaves and yogurt salad",
+                        "price": 1200,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Lamb Shank Fettah",
+                        "description": "Lamb shank fettah served with rice, toasted bread & tomato sauce with garlic",
+                        "price": 930,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Roasted Lamb Shank",
+                        "description": "Lamb shank in brown sauce served with plain rice, potato cubes & rosemary",
+                        "price": 950,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Khashkhash Kofta",
+                        "description": "Grilled meat kofta with poppy seed sauce, pomegranate molasses & saffron rice (spicy)",
+                        "price": 520,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Kofta with Cherry Sauce",
+                        "description": "Meat kofta with cherry sauce, butter & tarragon, served with smoked rice",
+                        "price": 560,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Veal Kofta with Rice",
+                        "description": "Grilled veal meatballs with rice, served with tomato & garlic sauce and saffron rice",
+                        "price": 420,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Grilled Chicken",
+                        "description": "Half grilled chicken marinated with salt, garlic & olive oil, served with grilled vegetables, white rice & tahini salad",
+                        "price": 450,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Stuffed Chicken with Vegetables",
+                        "description": "Chicken roll stuffed with vegetables, served with coriander & leek sauce and basmati white rice",
+                        "price": 480,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Family Feast (Serves Two)",
+                        "description": "Ziyara appetizers, grilled kofta, shish tawook, kebab, grilled baladi cheese served with plain rice, grilled vegetables & tahini salad",
+                        "price": 1700,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "tajin" : {
+                "name": "Casseroles",
+                "items":[
+                    {
+                        "name": "Pigeon Rice Casserole",
+                        "description": "Egyptian baked rice casserole with butter & cream, topped with pigeon pieces",
+                        "price": 990,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Oxtail Casserole",
+                        "description": "Oxtail casserole with onions & spices, served with saffron rice",
+                        "price": 720,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Kebab Halla Casserole",
+                        "description": "Lamb pieces slow-cooked with caramelized onions, served with white rice",
+                        "price": 650,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Okra & Meat Casserole",
+                        "description": "Okra casserole with beef cooked in tomato sauce & onions, served with white rice",
+                        "price": 550,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Molokhia Casserole",
+                        "description": "Egyptian molokhia casserole with garlic topping, served with vermicelli rice",
+                        "price": 220,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "desserts" : {
+                "name": "Desserts",
+                "items":[
+                    {
+                        "name": "Ziyara Maamoul",
+                        "description": "Maamoul with coriander, Ziyara's special recipe",
+                        "price": 360,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Date Pie",
+                        "description": "Served with walnuts & coriander",
+                        "price": 280,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Rozo",
+                        "description": "Rice pudding Ziyara-style with coconut paste, cinnamon, caramelized walnuts & mastic ice cream",
+                        "price": 260,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Ashura El Wali",
+                        "description": "Ashura with caramelized nuts, served with cotton candy",
+                        "price": 220,
+                        "img": "/",
+                        "page": true
+                    }
+                ]
+            },
+            "coldBeverages" : {
+                "name": "Cold Beverages",
+                "items":[
+                    {
+                        "name": "Fresh Seasonal Juices",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Flavored Lemonade",
+                        "description": "Your choice of mint or basil flavor",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Iced Milk",
+                        "description": "Milk blended with ice, coconut syrup, fresh mint & nuts",
+                        "price": 140,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Date Smoothie",
+                        "description": "Dates blended with milk, honey & yogurt with ice",
+                        "price": 150,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Sparkling Water",
+                        "description": "",
+                        "price": 85,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Barley Drink (Birell)",
+                        "description": "",
+                        "price": 90,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Red Bull",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "hotBeverages" : {
+                "name": "Hot Beverages",
+                "items":[
+                    {
+                        "name": "Egyptian Moghat",
+                        "description": "Egyptian moghat with ghee & sesame",
+                        "price": 160,
+                        "img": "/",
+                        "page": true
+                    },
+                    {
+                        "name": "Milk",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Flavored Tea & Herbs",
+                        "description": "",
+                        "price": 80,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Turkish Coffee",
+                        "description": "",
+                        "price": 90,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "French Coffee",
+                        "description": "",
+                        "price": 110,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Caff\u00e8 Latte",
+                        "description": "",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Cappuccino",
+                        "description": "",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "American Coffee",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Espresso",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Double Espresso",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Americano",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Macchiato",
+                        "description": "",
+                        "price": 100,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Hot Chocolate",
+                        "description": "",
+                        "price": 140,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Egyptian Tea Pot (Serves Two or More)",
+                        "description": "",
+                        "price": 150,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            },
+            "water" : {
+                "name": "Water",
+                "items":[
+                    {
+                        "name": "Small Water",
+                        "description": "",
+                        "price": 60,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Large Water",
+                        "description": "",
+                        "price": 90,
+                        "img": "/",
+                        "page": false
+                    },
+                    {
+                        "name": "Sparkling Water",
+                        "description": "",
+                        "price": 120,
+                        "img": "/",
+                        "page": false
+                    }
+                ]
+            }
+        }
+    }
+}

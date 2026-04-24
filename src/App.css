@@ -1,0 +1,160 @@
+@media (min-width: 721px) {
+    body {
+        cursor: none ;
+    }
+}
+.bg-main{
+    background-color: #E6DCC6;
+}
+.bg-secondary{
+    background-color: #473627;
+}
+.bg-third{
+  background-color: #D36553;
+}
+.text-main{
+    color: #D36553;
+}
+.text-secondary{
+    color: #473627;
+}
+.text-third{
+    color: #E6DCC6;
+}
+
+
+/* hero  */
+svg{
+    z-index: 1000;
+}
+svg #path{
+    fill: transparent;
+    stroke: #D36553;
+    stroke-width: 2px;
+    stroke-dasharray: 525;
+    stroke-dashoffset: 525;
+    animation: draw 4s ease-in-out forwards;
+}
+@keyframes draw {
+    0%{
+        stroke-dashoffset: 520;
+    }
+    50%{
+      fill: transparent;
+    }
+    100%{
+        fill: #D36553;
+        stroke-dashoffset: 0; 
+        stroke-width: 2px;
+    }
+    101%{
+      stroke-width: 0px;
+    }
+}
+.placeHoderChildLeft{
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    background-color: #E6DCC6;
+    left: 0;
+}
+.placeHoderChildRight{
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    background-color: #E6DCC6;
+    right: 0;
+}
+
+
+.firstPlace{
+    animation: moveFirstElement 12s ease-in-out infinite;
+    animation-delay: 6s;
+}
+
+
+.secondPlace{
+    animation: moveSecondElement 12s ease-in-out infinite;
+    animation-delay: 6s;
+}
+@media (max-width: 720px) {
+  .firstPlace{
+    animation-delay: 5.5s;
+  }
+  .secondPlace{
+    animation-delay: 5.5s;
+  }
+}
+@keyframes moveFirstElement {
+  /* 0 → 5s (stay) */
+  0%,
+  41.67% {
+    transform: translateY(0);
+  }
+
+  /* 5 → 6s (move up) */
+  50% {
+    transform: translateY(calc(-100% - 8px));
+  }
+
+  /* instant jump at 6s */
+  50.00001% {
+    transform: translateY(calc(100% + 8px));
+  }
+
+  /* 6 → 11s (stay at bottom) */
+  91.67% {
+    transform: translateY(calc(100% + 8px));
+  }
+
+  /* 11 → 12s (return to center) */
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes moveSecondElement {
+   /* 0 → 5s (stay الأصل) */
+  0%,
+  41.67% {
+    transform: translateY(0);
+  }
+
+  /* 5 → 6s (move up 100% + 8px) */
+  50% {
+    transform: translateY(calc(-100% - 8px));
+  }
+
+  /* 6 → 11s (stay there) */
+  91.67% {
+    transform: translateY(calc(-100% - 8px));
+  }
+
+  /* 11 → 12s (move up again to 200% + 16px) */
+  100% {
+    transform: translateY(calc(-200% - 16px));
+  }
+}
+.bigSign{
+    animation: spin 2s ease-out infinite;
+    animation-delay: 5.5s;
+    opacity: 0.5;
+}
+@keyframes spin {
+    0% {
+        scale: 1;
+        opacity: 0.5;
+    }
+    50% {
+        scale: 1.5;
+        opacity: 0.25;
+    }
+    100% {
+        scale: 1;
+        opacity: 0.5;
+    }
+}
+
+.langBox{
+  cursor: none;
+}
